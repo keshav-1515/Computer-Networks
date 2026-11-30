@@ -1,0 +1,43 @@
+# C build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.dll
+build/
+bin/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Generated experiment data
+outputs/
+output/
+*.log
+*.tmp
+*.temp
+*.pcap
+*.pcapng
+
+# Private source material and archives
+*.pdf
+*.zip
+*.7z
+*.rar
+
+# Local extraction workspace
+tmp/
